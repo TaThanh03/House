@@ -22,8 +22,11 @@
 - [x] Insulation: every fact checked against its source (2026-12-08); sources table at the end of the file.
 - [ ] Insulation: the CEE sheets for roofs, walls and floors are repealed from 2027-05-01; recheck the R values then.
 - [ ] Insulation: have the "signs to works level" table reviewed by a professional (it is judgement, not a source).
-- [ ] Next subjects, in order of what a viewing meets first: damp and moisture, structure and cracks, ventilation,
-      heating and hot water, electricity, roof, ground risks, plumbing and sewage, asbestos and lead, planning rules.
+- [x] Rank the subjects by the cost of a wrong estimate (tiers 1-4, `knowledge/README.md`, 2026-12-08).
+- [ ] Have the ranking reviewed by a building professional (it is judgement); check its "(to verify)" (asbestos
+      diagnostic scope at sale).
+- [ ] Next subjects, in ranking order: ground risks, structure and cracks, damp and moisture (tier 1); roof and frame,
+      asbestos and lead, planning rules, sewage (tier 2); heating; electricity, ventilation.
 
 ## Reference
 - [ ] (becomes a knowledge subject) House types common in Île-de-France (millstone *meulière* houses, post-war *pavillons*, 1970s houses, ...):

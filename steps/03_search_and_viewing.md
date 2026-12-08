@@ -34,6 +34,9 @@ water, electricity, plumbing and sewage, inside layout. For each point write wha
 How to judge each area, what a good and a bad sign look like, and which simple tools to bring: the
 [`knowledge/`](../knowledge/README.md) file of that subject (e.g. [insulation](../knowledge/insulation.md)).
 
+Short on time? Spend it in the order of the [knowledge ranking](../knowledge/README.md#what-to-learn-first-ranked-by-the-cost-of-a-wrong-estimate):
+ground, structure and damp first, because a mistake there costs the most.
+
 Signs that call for a professional before any offer:
 - cracks in outside walls, above all diagonal or wider than a few millimetres, or doors and windows that stick:
   possible ground movement. Île-de-France has many clay areas that shrink in dry summers → structural engineer;
