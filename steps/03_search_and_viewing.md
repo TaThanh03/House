@@ -31,6 +31,8 @@ against your EON (step 1).
 Follow the checklist from the outside in: plot and outside walls, roof, structure, damp, windows, heating and hot
 water, electricity, plumbing and sewage, inside layout. For each point write what you **see**, not what you are told
 ("crack 2 mm wide above the garage door", not "small crack, normal according to the seller").
+How to judge each area, what a good and a bad sign look like, and which simple tools to bring: the
+[`knowledge/`](../knowledge/README.md) file of that subject (e.g. [insulation](../knowledge/insulation.md)).
 
 Signs that call for a professional before any offer:
 - cracks in outside walls, above all diagonal or wider than a few millimetres, or doors and windows that stick:

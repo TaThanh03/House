@@ -28,6 +28,9 @@ renovation advisor later: it is their starting point.
    - *heavy renovation*: insulation of the whole envelope, roof, electrical and plumbing networks, layout changes;
      you live elsewhere during the works.
    Also: do you do some work yourself (*DIY*), or does everything go to professionals?
+   What each level means for a given part of the house (e.g. when insulation needs a top-up and when it needs a
+   complete redo), and how to tell at a viewing: [`knowledge/`](../knowledge/README.md). Skim it before choosing,
+   so the level you write matches works you understand.
 7. **Energy target.** The energy performance certificate (*diagnostic de performance énergétique*, DPE) rates a house
    from A to G. Decide the class you want to reach after works, and whether you accept buying an F or G house
    (cheaper, but heavy works, and it limits renting it out later) **(to verify: current rules on renting F/G

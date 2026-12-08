@@ -19,7 +19,8 @@ Cost figures for Île-de-France are not in this framework yet **(to do: dated pu
 ranges from a professional at the second visit, and write their source in the estimate.
 
 ## How
-1. **List the works by lot**, from the viewing checklist. Typical lots: structure and foundations, roof and frame,
+1. **List the works by lot**, from the viewing checklist. For each lot, the "from signs to works level" table of its
+   [`knowledge/`](../knowledge/README.md) file turns what you saw into nothing / light / medium / heavy works. Typical lots: structure and foundations, roof and frame,
    outside walls and insulation of the envelope, windows, heating and hot water, ventilation, electricity, plumbing
    and sewage, inside layout, finishes (floors, paint), kitchen, bathrooms, outside (drainage, fences, driveway).
 2. **Order by priority**:

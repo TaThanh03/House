@@ -15,6 +15,8 @@ Guide: [step 3](../steps/03_search_and_viewing.md)
 
 ## On site
 Mark each line: OK / to watch / works needed / unknown. Photos: note the photo number.
+How to judge an area: its file in [`knowledge/`](../knowledge/README.md) (e.g. attic, walls, windows, floor:
+[insulation](../knowledge/insulation.md)).
 
 | Area | What to look at | Seen | Mark |
 |---|---|---|---|

@@ -16,9 +16,15 @@
 - [ ] Step 4: cost ratios per m² and per lot for Île-de-France, from dated public sources only; ranges, not points.
 - [ ] Steps 5-9: write when the earlier steps are reviewed.
 
+## Knowledge (`knowledge/README.md` lists the subjects)
+- [x] Folder, template and index (2026-12-08); insulation drafted as the model subject.
+- [ ] Insulation: check its "(to verify)" sources (ADEME loss split, DPE sections, energy audit at sale, aid R values).
+- [ ] Next subjects, in order of what a viewing meets first: damp and moisture, structure and cracks, ventilation,
+      heating and hot water, electricity, roof, ground risks, plumbing and sewage, asbestos and lead, planning rules.
+
 ## Reference
-- [ ] House types common in Île-de-France (millstone *meulière* houses, post-war *pavillons*, 1970s houses, ...):
+- [ ] (becomes a knowledge subject) House types common in Île-de-France (millstone *meulière* houses, post-war *pavillons*, 1970s houses, ...):
       typical weak points per period, to guide the viewing.
-- [ ] Ground risks per département: clay shrink-swell, old quarries, gypsum dissolution, flood zones; which service
+- [ ] (becomes a knowledge subject) Ground risks per département: clay shrink-swell, old quarries, gypsum dissolution, flood zones; which service
       holds the maps.
 - [ ] Find the official link for the quarry inspectorate (*Inspection générale des carrières*, IGC).

@@ -27,7 +27,8 @@ revise your need or your budget.
 | 8 | Works follow-up | | planned |
 | 9 | Handover of the works (*réception des travaux*) and after | | planned |
 
-Templates to copy and fill: [`templates/`](templates/). Official sources and where to get free advice:
+How to judge each part of a house (what to measure, good and bad signs, which works level it calls for):
+[`knowledge/`](knowledge/README.md). Templates to copy and fill: [`templates/`](templates/). Official sources and where to get free advice:
 [`reference/sources.md`](reference/sources.md).
 
 ## Conventions
