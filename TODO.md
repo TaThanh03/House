@@ -1,7 +1,7 @@
 # House TODO
 
 ## Before opening to the public
-- [ ] Choose a license (text and templates; e.g. a Creative Commons license for the content) and add `LICENSE`.
+- [x] License: CC BY-SA 4.0, official text in `LICENSE` (2026-12-08).
 - [ ] Check every **(to verify)** item against its official source; replace the mark with "checked YYYY-MM-DD".
       `grep -rn "to verify" steps templates reference`
 - [ ] First review round with friends: steps 1, 3, 4 and their templates.

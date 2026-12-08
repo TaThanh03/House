@@ -47,4 +47,6 @@ Friends reviewing: open an issue, or comment on the file, with the step number. 
 you did it yourself, what is wrong, what is unclear.
 
 ## License
-To be chosen before the repository is opened to the public.
+Text and templates: [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](LICENSE).
+You may copy, adapt and share them, also commercially, if you credit this repository
+(https://github.com/TaThanh03/House) and share your changes under the same license.
