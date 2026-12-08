@@ -13,33 +13,51 @@ Insulation slows heat leaving the house in winter and entering in summer. A poor
 walls even when the air is warm, has high bills, gets a poor energy class (which lowers its value and limits renting
 it out), and can have condensation and mould on cold walls.
 
-Heat escapes through every part of the envelope. In an uninsulated house, a commonly quoted split is roughly: roof
-25-30 %, walls 20-25 %, air leaks and ventilation 20-25 %, windows 10-15 %, floor 7-10 %, thermal bridges 5-10 %
-**(to verify: ADEME figure)**. So the roof is usually the first and cheapest gain, and windows alone are rarely the
-answer, although they are what sellers mention most.
+Heat escapes through every part of the envelope. For an uninsulated house built before 1974, ADEME (the French
+environment and energy agency) gives this split: roof 25-30 %, walls 20-25 %, air renewal and leaks 20-25 %, windows
+10-15 %, low floor 7-10 %, thermal bridges 5-10 % [1]. ADEME adds that the roof should be insulated first because it
+is "the most cost-effective action". Windows alone are rarely the answer, although they are what sellers mention most.
 
 **How insulation is measured**: by its *thermal resistance* R, in m²·K/W. The higher R, the better. R depends on the
 material and its thickness: R = thickness (m) / λ, where λ (lambda, W/m·K) is the material's conductivity, printed on
 the product. Example: a common mineral wool has λ ≈ 0.035-0.040, so 10 cm gives R ≈ 2.5-2.9 and 28 cm gives R ≈ 7-8.
 For windows the measure is the other way round: *Uw* (W/m²·K), the lower the better.
 
-Reference levels for public aid are a useful target, because they are what a renovation is expected to reach
-**(to verify: current values on france-renov.gouv.fr)**: attic floor R ≥ 7, sloping roof R ≥ 6, walls R ≥ 3.7,
-floor over an unheated space R ≥ 3, windows Uw ≤ 1.3.
+A useful target is the minimum level that public aid requires, because it is what a renovation is expected to
+reach. The energy savings certificates (*certificats d'économies d'énergie*, CEE) set, for existing homes [2]:
+
+| Element | Minimum | Sheet |
+|---|---|---|
+| Lost attic floor (*comble perdu*) | R ≥ 7 | BAR-EN-101 |
+| Sloping roof (*rampant de toiture*) | R ≥ 6 | BAR-EN-101 |
+| Walls, from inside or outside | R ≥ 3.7 | BAR-EN-102 |
+| Floor (*plancher*) | R ≥ 3 | BAR-EN-103 |
+| Windows and French windows | Uw ≤ 1.3 with Sw ≥ 0.3, or Uw ≤ 1.7 with Sw ≥ 0.36 | BAR-EN-104 |
+| Roof windows | Uw ≤ 1.5 and Sw ≤ 0.36 | BAR-EN-104 |
+
+Sw is the share of solar heat the window lets in. The sheets for roofs, walls and floors are repealed from
+1 May 2027 [2]: check the new values after that date. The state aid *MaPrimeRénov'* no longer funds insulation as a
+single job in mainland France; it funds it only inside a complete renovation (*rénovation d'ampleur*) [3]. Aid in
+detail: step 2.
 
 ## How to assess it
 ### From the desk
-- **Year built.** France's first thermal regulation dates from 1974 **(to verify)**. A house built before it was
-  usually built without insulation; anything added since depends on past works (ask for invoices). Houses from the
-  1970s-1990s often have thin insulation (a few centimetres) that is far from today's levels.
+- **Year built.** France's first thermal regulation, for new housing, dates from 1974 (decrees of 10 April 1974,
+  applied in two phases, May 1974 and July 1975) [4]. A house built before it was usually built without
+  insulation; anything added since depends on past works (ask for invoices). Houses from the 1970s-1990s often have
+  thin insulation (a few centimetres) that is far from today's levels.
 - **The energy certificate (*diagnostic de performance énergétique*, DPE).** Beyond the A-G class, the certificate
-  issued since 2021 describes each element of the envelope (walls, roof, floor, windows) and rates its insulation,
-  and shows where the heat is lost **(to verify: exact sections of the current DPE)**. Read those pages, not only the
-  letter. Check the DPE's date and that its description matches what you see (thickness, glazing): a DPE can be
-  based on assumptions when the diagnostician couldn't see or had no invoice.
-- **The energy audit (*audit énergétique*).** For the sale of a house in the lowest classes, the seller must provide
-  one **(to verify: which classes, since when)**. It gives renovation scenarios step by step, with estimated costs
-  and the class reached: the best desk input for step 4.
+  issued since 1 July 2021 contains [5]:
+  - a diagram of where the heat is lost, in %: walls, low floor, high floor (ceiling or roof), windows and doors
+    (*menuiseries*), thermal bridges, ventilation;
+  - a rating of the insulation on four levels (*insuffisante, moyenne, bonne, très bonne*): overall, and for the
+    walls, low floor, high floor and windows separately.
+  Read those pages, not only the letter. Check the DPE's date and that its description matches what you see
+  (thickness, glazing): a DPE can be based on assumptions when the diagnostician couldn't see or had no invoice.
+- **The energy audit (*audit énergétique*).** When a house rated E, F or G is sold, the seller must provide one; it
+  will also apply to D from 1 January 2034 [6]. It contains at least two proposals of works, in one or several steps,
+  the last step reaching at least class B, with the cost of the works and the aid available. It is valid 5 years [6].
+  The best desk input for step 4.
 - **Energy bills.** Ask for 2-3 years of consumption (kWh, not euros). Divide by the living area: a rough kWh/m² per
   year to compare houses heated the same way. Low bills can also mean a house that was barely heated.
 
@@ -82,9 +100,9 @@ are the better guide when you have one.
 | Sloping roof insulation, from inside | Keeps the roof as is | Loses some height; finishes to redo | No | Roof in good condition first (leaks) |
 | Sloping roof insulation, from outside (*sarking*) | No loss inside; done with a re-roofing | Expensive unless the roof is redone anyway | Usually yes (roof look changes) | Re-roofing |
 | Walls from inside (*isolation thermique par l'intérieur*, ITI) | Room by room; facade unchanged | Loses floor area; thermal bridges at floors and inside walls; rooms to redo | No | Electricity and plumbing in those walls; old walls: breathable materials only |
-| Walls from outside (*isolation thermique par l'extérieur*, ITE) | Best result, no thermal bridges, no loss inside, done while living in the house | Expensive; changes the facade; may be refused by the local plan or near a monument; not suitable for decorative facades (millstone, brick details) | Yes: prior declaration at least **(to verify)** | Planning rules checked first; roof overhangs and window sills adapted |
+| Walls from outside (*isolation thermique par l'extérieur*, ITE) | Best result, no thermal bridges, no loss inside, done while living in the house | Expensive; changes the facade; may be refused by the local plan or near a monument; not suitable for decorative facades (millstone, brick details) | Yes: prior declaration (*déclaration préalable*, DP) at least [7] | Planning rules checked first; roof overhangs and window sills adapted |
 | Floor over basement or crawl space | Simple when the basement is accessible; warm floors | Lowers the basement ceiling a little | No | Pipes and wiring under the floor |
-| Windows | Comfort, noise, air tightness | Only 10-15 % of losses; new airtight windows without ventilation → damp | Yes if the look changes (material, colour, division) **(to verify)** | Ventilation; ideally with wall insulation (window position) |
+| Windows | Comfort, noise, air tightness | Only 10-15 % of losses; new airtight windows without ventilation → damp | Yes, a DP when the look changes [8]; ask the town hall for a same-look replacement | Ventilation; ideally with wall insulation (window position) |
 
 **Order of works**: envelope first (roof, walls, floor, windows), then ventilation with it, then the heating system
 sized for the insulated house. Changing the heating first means paying for a system too big for the house after works.
@@ -110,11 +128,18 @@ sized for the insulated house. Changing the heating first means paying for a sys
 - An architect or a contractor used to old buildings: walls of stone, millstone or old brick.
 
 ## Sources
-| Fact | Source | Checked |
+Checked 2026-12-08. A "verified" date is the date the page itself shows.
+
+| # | Fact | Source |
 |---|---|---|
-| Split of heat losses in an uninsulated house | ADEME (French environment and energy agency), to find | (to verify) |
-| First thermal regulation 1974 | to find (ministry or ADEME) | (to verify) |
-| DPE content since 2021 (description per element) | service-public.fr, DPE page | (to verify) |
-| Energy audit at sale: which classes, since when | service-public.fr, energy audit page | (to verify) |
-| Reference R and Uw values for aid | france-renov.gouv.fr | (to verify) |
-| Permit for outside wall insulation and window changes | service-public.fr, prior declaration page | (to verify) |
+| 1 | Split of heat losses, uninsulated house built before 1974; roof first | ADEME, infographic "Pourquoi et comment isoler son logement", December 2022: https://librairie.ademe.fr/ged/979/infographie-pourquoi-comment-isoler-logement-202212.pdf (its text layer shows the house type, the roof at 25-30 % and the ranges 20-25, 10-15, 7-10, 5-10 %; the other element labels, and the second 20-25 %, are drawn in the graphic: read it there) |
+| 2 | Minimum R, Uw, Sw for CEE aid; repeal 1 May 2027 | Ministry of ecological transition, standardised operation sheets BAR-EN-101 vA64-6, BAR-EN-102 vA65-4, BAR-EN-103 vA64-6 (from 1 January 2025), BAR-EN-104 vA54-2 (from 1 January 2024): https://www.ecologie.gouv.fr/politiques-publiques/operations-standardisees-deconomies-denergie (page updated 2026-12-02) |
+| 3 | MaPrimeRénov': insulation only in a complete renovation (mainland France) | service-public.gouv.fr F35083, verified 2026-09-01: https://www.service-public.gouv.fr/particuliers/vosdroits/F35083 (the per-job list names heating items and the audit, no insulation) |
+| 4 | First thermal regulation 1974 | A. Pouget, "La mobilisation des réglementations thermiques au service de la transition énergétique", *Responsabilité & Environnement* n° 90, Annales des Mines, April 2018: https://www.annales.org/site/re/2018/re90/2018-04-14.pdf |
+| 5 | DPE content since 1 July 2021 | ANIL (national housing information agency), "DPE : nouveau cadre réglementaire…", up to date 2021-07-29: https://www.anil.org/aj-dpe-mentions-obligatoires-annonces-baux-immobiliers/ (arrêté of 31 March 2021) |
+| 6 | Energy audit at sale | service-public.gouv.fr F37110, verified 2026-09-14: https://www.service-public.gouv.fr/particuliers/vosdroits/F37110 |
+| 7 | Outside wall insulation is a change of the outside look (DP) | service-public.gouv.fr F17578, verified 2026-10-22: https://www.service-public.gouv.fr/particuliers/vosdroits/F17578 |
+| 8 | Windows, shutters, doors: DP when the outside look changes | service-public.gouv.fr F36762, verified 2026-11-10: https://www.service-public.gouv.fr/particuliers/vosdroits/F36762 (a same-look replacement is not addressed) |
+
+Not from a source (stated as such in the text): λ values of mineral wool (read the product label), the 10-15 °C
+difference for thermal imaging (rule of thumb), the "signs to works level" table (judgement, to review).

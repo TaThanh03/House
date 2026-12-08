@@ -11,6 +11,7 @@
 - [x] Step 1 Expression of need: draft guide + template (2026-12-08).
 - [ ] Step 2 Budget and financing: purchase price, notary fees, works, margin; loans and public aid (*MaPrimeRénov'*,
       *éco-PTZ*, energy savings certificates (*CEE*), reduced VAT). Aid rules change yearly: link and date them.
+      Found 2026-12-08: MaPrimeRénov' funds insulation only inside a complete renovation (service-public F35083).
 - [x] Step 3 Search and viewing: draft guide + checklist (2026-12-08).
 - [x] Step 4 Works estimation: draft guide + estimate template, method only, no cost figures (2026-12-08).
 - [ ] Step 4: cost ratios per m² and per lot for Île-de-France, from dated public sources only; ranges, not points.
@@ -18,7 +19,9 @@
 
 ## Knowledge (`knowledge/README.md` lists the subjects)
 - [x] Folder, template and index (2026-12-08); insulation drafted as the model subject.
-- [ ] Insulation: check its "(to verify)" sources (ADEME loss split, DPE sections, energy audit at sale, aid R values).
+- [x] Insulation: every fact checked against its source (2026-12-08); sources table at the end of the file.
+- [ ] Insulation: the CEE sheets for roofs, walls and floors are repealed from 2027-05-01; recheck the R values then.
+- [ ] Insulation: have the "signs to works level" table reviewed by a professional (it is judgement, not a source).
 - [ ] Next subjects, in order of what a viewing meets first: damp and moisture, structure and cracks, ventilation,
       heating and hot water, electricity, roof, ground risks, plumbing and sewage, asbestos and lead, planning rules.
 
